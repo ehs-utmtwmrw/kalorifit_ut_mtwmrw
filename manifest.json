@@ -1,0 +1,25 @@
+{
+  "name": "KaloriFit - Program Defisit Kalori",
+  "short_name": "KaloriFit",
+  "description": "Program Penurunan Berat Badan & Defisit Kalori Karyawan",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#F4F7F6",
+  "theme_color": "#10B981",
+  "icons": [
+    {
+      "src": "logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
